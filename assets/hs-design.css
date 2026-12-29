@@ -495,3 +495,11 @@ main p{text-wrap:pretty}
   .hero-sba .hero-creds span:not(:last-child)::after{content:none}
   .hero-ids span{display:block;margin-left:0}
 }
+
+/* Homepage contracting section without the second badge */
+.ko.solo{grid-template-columns:minmax(0,1fr);margin-top:24px}
+.sec .site-list a,.sec .site-list a::after{text-decoration:none}
+.sec .site-list a:hover .sn{text-decoration:underline;text-underline-offset:3px}
+.site-list.narrow{max-width:980px}
+.copy.sp{margin-left:10px;min-height:32px;padding:0 12px}
+@media(min-width:901px){.adv-cards.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
