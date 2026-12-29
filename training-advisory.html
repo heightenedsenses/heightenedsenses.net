@@ -55,76 +55,208 @@
 </style>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://heightenedsenses.net/#org",
+   "name": "Heightened Senses, LLC",
+   "alternateName": "Heightened Senses",
+   "url": "https://heightenedsenses.net/",
+   "logo": "https://heightenedsenses.net/assets/logo-full.png",
+   "description": "Service-Disabled Veteran-Owned Small Business (SDVOSB) providing uncrewed aircraft system (UAS) and counter-UAS integration, NDAA-compliant procurement, operator training, and paid advisory for federal, public safety, critical-infrastructure, and allied-manufacturer clients.",
+   "foundingDate": "2023-07",
+   "founder": {
+    "@type": "Person",
+    "name": "Paul Chambers",
+    "alternateName": "Buck Chambers",
+    "jobTitle": "Founder and Owner",
+    "description": "Retired U.S. Marine Corps Gunnery Sergeant; counterintelligence and HUMINT background; FAA Part 107 certificated remote pilot."
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Sneads Ferry",
+    "addressRegion": "NC",
+    "postalCode": "28460",
+    "addressCountry": "US"
+   },
+   "telephone": "+1-910-240-2901",
+   "email": "contracts@heightenedsenses.net",
+   "sameAs": [
+    "https://www.linkedin.com/company/heightened-senses-llc"
+   ],
+   "identifier": [
     {
-      "@type": "Organization",
-      "@id": "https://heightenedsenses.net/#org",
-      "name": "Heightened Senses, LLC",
-      "alternateName": "Heightened Senses",
-      "url": "https://heightenedsenses.net/",
-      "logo": "https://heightenedsenses.net/assets/logo-full.png",
-      "description": "Service-Disabled Veteran-Owned Small Business (SDVOSB) providing uncrewed aircraft system (UAS) and counter-UAS integration, NDAA-compliant procurement, operator training, and paid advisory for federal, public safety, critical-infrastructure, and allied-manufacturer clients.",
-      "foundingDate": "2023-07",
-      "founder": {"@type": "Person", "name": "Paul Chambers", "alternateName": "Buck Chambers", "jobTitle": "Founder and Owner", "description": "Retired U.S. Marine Corps Gunnery Sergeant; counterintelligence and HUMINT background; FAA Part 107 certificated remote pilot."},
-      "address": {"@type": "PostalAddress", "addressLocality": "Sneads Ferry", "addressRegion": "NC", "postalCode": "28460", "addressCountry": "US"},
-      "telephone": "+1-910-240-2901",
-      "email": "contracts@heightenedsenses.net",
-      "sameAs": ["https://www.linkedin.com/company/heightened-senses-llc"],
-      "identifier": [
-        {"@type": "PropertyValue", "propertyID": "CAGE", "value": "9XFG8"},
-        {"@type": "PropertyValue", "propertyID": "UEI", "value": "SSZREV67GJK5"},
-        {"@type": "PropertyValue", "propertyID": "NAICS", "value": "336411, 334511, 423860, 425120, 541330, 541611, 561621, 611430, 611519"}
-      ],
-      "knowsAbout": ["Uncrewed aircraft systems", "Counter-UAS", "C-UAS integration", "NDAA Section 848 compliance", "American Security Drone Act", "Blue UAS", "Federal procurement", "SDVOSB set-asides", "ITAR and EAR export controls", "U.S. defense market entry for allied manufacturers", "Critical infrastructure drone detection", "UAS operator training"],
-      "areaServed": "US"
+     "@type": "PropertyValue",
+     "propertyID": "CAGE",
+     "value": "9XFG8"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://heightenedsenses.net/training-advisory.html",
-      "url": "https://heightenedsenses.net/training-advisory.html",
-      "name": "Training & Advisory | Heightened Senses",
-      "isPartOf": {"@id": "https://heightenedsenses.net/#org"},
-      "about": {"@id": "https://heightenedsenses.net/#service"},
-      "dateModified": "2026-11-01"
+     "@type": "PropertyValue",
+     "propertyID": "UEI",
+     "value": "SSZREV67GJK5"
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://heightenedsenses.net/"},
-        {"@type": "ListItem", "position": 2, "name": "Training & Advisory", "item": "https://heightenedsenses.net/training-advisory.html"}
-      ]
-    },
-    {
-      "@type": "Service",
-      "@id": "https://heightenedsenses.net/#service",
-      "name": "UAS and Counter-UAS Training and Advisory",
-      "serviceType": "Defense technology advisory, compliance review, and operator training",
-      "provider": {"@id": "https://heightenedsenses.net/#org"},
-      "areaServed": "US",
-      "audience": {"@type": "Audience", "audienceType": "Federal agencies, military installations, public safety agencies, critical infrastructure operators, U.S. and allied UAS and C-UAS manufacturers"},
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Engagement Model",
-        "itemListElement": [
-          {"@type": "Offer", "name": "Project Advisory (scoped deliverable)", "description": "Configuration-specific NDAA and ASDA compliance analysis, sources-sought response, federal or U.S. market entry plan, C-UAS program design, or solicitation quote package. Two to eight weeks. 50 percent on signature, 50 percent on delivery.", "priceSpecification": {"@type": "PriceSpecification", "minPrice": 5000, "maxPrice": 25000, "priceCurrency": "USD"}},
-          {"@type": "Offer", "name": "Go-to-Market Retainer", "description": "Ongoing U.S. market entry and GTM advisory for UAS, C-UAS, and sensor manufacturers. Three-month minimum.", "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": 5000, "priceCurrency": "USD", "unitText": "per month"}},
-          {"@type": "Offer", "name": "On-Site and Field Work", "description": "Site surveys, demonstration support, operator training delivery, multi-vendor evaluations. Travel and lodging at cost.", "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": 2000, "maxPrice": 2500, "priceCurrency": "USD", "unitText": "per principal day"}}
-        ]
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {"@type": "Question", "name": "Does Heightened Senses charge for advisory work?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every engagement runs on a one-page Statement of Work with a named deliverable, timeline, and fee. We start with a short scoping call to confirm fit and define the scope. Project advisory typically runs $5,000 to $25,000 by scope, go-to-market retainers start at $2,500 per month with a three-month minimum, and on-site work is $2,000 to $2,500 per principal day plus travel at cost."}},
-        {"@type": "Question", "name": "Can Heightened Senses help a non-U.S. drone or counter-drone company enter the U.S. market?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Heightened Senses advises allied foreign manufacturers on export control posture (ITAR, EAR, FMS), NDAA Section 848 and Buy American positioning, SDVOSB channel structure, teaming agreements, and scoped introductions into U.S. federal, public safety, and critical-infrastructure markets. Typical U.S. defense sales cycles run 12 to 24 months and the engagement is planned around that."}},
-        {"@type": "Question", "name": "Is Heightened Senses a manufacturer or a reseller?", "acceptedAnswer": {"@type": "Answer", "text": "Neither exclusively. Heightened Senses is an integrator, authorized reseller, trainer, and advisory practice. It is not a manufacturer. Manufacturers it represents are disclosed before any advisory work begins, and if the right answer is a platform it does not carry, that is the answer the client receives."}},
-        {"@type": "Question", "name": "If Heightened Senses advises my agency on a requirement, can it also bid on the procurement?", "acceptedAnswer": {"@type": "Answer", "text": "No. As a matter of company policy, advisory and supply are kept separate. Where we help an agency develop a requirement, specification, statement of work, or grant application, Heightened Senses does not compete for the resulting procurement, and it states that in writing at the start of the engagement. Federal procurement standards at 2 CFR 200.319(b) address contractors that develop or draft specifications, requirements, statements of work, or invitations for bids, and some grant programs, including the FY2027 FEMA Counter-UAS Grant Program, add their own restrictions. It applies that policy whether or not a specific rule reaches the engagement."}},
-        {"@type": "Question", "name": "Does Heightened Senses certify counter-UAS operators?", "acceptedAnswer": {"@type": "Answer", "text": "No. Under 6 CFR Part 124, the FBI National Counter-UAS Training Center is the sole certifying authority for mitigation and detection-and-warning certification. Heightened Senses delivers system-level operator, maintainer, and supervisor training, exercise design, and OEM-authorized proficiency training that sits on top of that certification. It does not issue certifications and is not a certified training center."}},
-        {"@type": "Question", "name": "How do NDAA and ASDA compliance reviews relate to Blue UAS status?", "acceptedAnswer": {"@type": "Answer", "text": "NDAA Section 848 and the American Security Drone Act restrict federal procurement and operation of uncrewed aircraft systems from covered foreign entities. Blue UAS Cleared status and other applicable federal UAS compliance documentation are reviewed by platform and configuration as part of the acquisition analysis. Blue UAS status alone does not establish every compliance requirement for a purchase. Heightened Senses prepares a written, sourced compliance analysis by configuration that an agency can place in its contract file. The agency and its contracting officer make the compliance determination."}}
-      ]
+     "@type": "PropertyValue",
+     "propertyID": "NAICS",
+     "value": "336411, 334511, 423860, 425120, 541330, 541611, 561621, 611430, 611519"
     }
-  ]
+   ],
+   "knowsAbout": [
+    "Uncrewed aircraft systems",
+    "Counter-UAS",
+    "C-UAS integration",
+    "NDAA Section 848 compliance",
+    "American Security Drone Act",
+    "Blue UAS",
+    "Federal procurement",
+    "SDVOSB set-asides",
+    "ITAR and EAR export controls",
+    "U.S. defense market entry for allied manufacturers",
+    "Critical infrastructure drone detection",
+    "UAS operator training"
+   ],
+   "areaServed": "US",
+   "legalName": "Heightened Senses, LLC"
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://heightenedsenses.net/training-advisory.html",
+   "url": "https://heightenedsenses.net/training-advisory.html",
+   "name": "Training & Advisory | Heightened Senses",
+   "isPartOf": {
+    "@id": "https://heightenedsenses.net/#org"
+   },
+   "about": {
+    "@id": "https://heightenedsenses.net/#service"
+   },
+   "dateModified": "2026-11-01"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://heightenedsenses.net/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Training & Advisory",
+     "item": "https://heightenedsenses.net/training-advisory.html"
+    }
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://heightenedsenses.net/#service",
+   "name": "UAS and Counter-UAS Training and Advisory",
+   "serviceType": "Defense technology advisory, compliance review, and operator training",
+   "provider": {
+    "@id": "https://heightenedsenses.net/#org"
+   },
+   "areaServed": "US",
+   "audience": {
+    "@type": "Audience",
+    "audienceType": "Federal agencies, military installations, public safety agencies, critical infrastructure operators, U.S. and allied UAS and C-UAS manufacturers"
+   },
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Engagement Model",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "name": "Project Advisory (scoped deliverable)",
+      "description": "Configuration-specific NDAA and ASDA compliance analysis, sources-sought response, federal or U.S. market entry plan, C-UAS program design, or solicitation quote package. Two to eight weeks. 50 percent on signature, 50 percent on delivery.",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 5000,
+       "maxPrice": 25000,
+       "priceCurrency": "USD"
+      }
+     },
+     {
+      "@type": "Offer",
+      "name": "Go-to-Market Retainer",
+      "description": "Ongoing U.S. market entry and GTM advisory for UAS, C-UAS, and sensor manufacturers. Three-month minimum.",
+      "priceSpecification": {
+       "@type": "UnitPriceSpecification",
+       "minPrice": 5000,
+       "priceCurrency": "USD",
+       "unitText": "per month"
+      }
+     },
+     {
+      "@type": "Offer",
+      "name": "On-Site and Field Work",
+      "description": "Site surveys, demonstration support, operator training delivery, multi-vendor evaluations. Travel and lodging at cost.",
+      "priceSpecification": {
+       "@type": "UnitPriceSpecification",
+       "minPrice": 2000,
+       "maxPrice": 2500,
+       "priceCurrency": "USD",
+       "unitText": "per principal day"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does Heightened Senses charge for advisory work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Every engagement runs on a one-page Statement of Work with a named deliverable, timeline, and fee. We start with a short scoping call to confirm fit and define the scope. Project advisory typically runs $5,000 to $25,000 by scope, go-to-market retainers start at $2,500 per month with a three-month minimum, and on-site work is $2,000 to $2,500 per principal day plus travel at cost."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can Heightened Senses help a non-U.S. drone or counter-drone company enter the U.S. market?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Heightened Senses advises allied foreign manufacturers on export control posture (ITAR, EAR, FMS), NDAA Section 848 and Buy American positioning, SDVOSB channel structure, teaming agreements, and scoped introductions into U.S. federal, public safety, and critical-infrastructure markets. Typical U.S. defense sales cycles run 12 to 24 months and the engagement is planned around that."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Heightened Senses a manufacturer or a reseller?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Neither exclusively. Heightened Senses is an integrator, authorized reseller, trainer, and advisory practice. It is not a manufacturer. Manufacturers it represents are disclosed before any advisory work begins, and if the right answer is a platform it does not carry, that is the answer the client receives."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "If Heightened Senses advises my agency on a requirement, can it also bid on the procurement?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. As a matter of company policy, advisory and supply are kept separate. Where we help an agency develop a requirement, specification, statement of work, or grant application, Heightened Senses does not compete for the resulting procurement, and it states that in writing at the start of the engagement. Federal procurement standards at 2 CFR 200.319(b) address contractors that develop or draft specifications, requirements, statements of work, or invitations for bids, and some grant programs, including the FY2027 FEMA Counter-UAS Grant Program, add their own restrictions. It applies that policy whether or not a specific rule reaches the engagement."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Heightened Senses certify counter-UAS operators?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Under 6 CFR Part 124, the FBI National Counter-UAS Training Center is the sole certifying authority for mitigation and detection-and-warning certification. Heightened Senses delivers system-level operator, maintainer, and supervisor training, exercise design, and OEM-authorized proficiency training that sits on top of that certification. It does not issue certifications and is not a certified training center."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do NDAA and ASDA compliance reviews relate to Blue UAS status?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "NDAA Section 848 and the American Security Drone Act restrict federal procurement and operation of uncrewed aircraft systems from covered foreign entities. Blue UAS Cleared status and other applicable federal UAS compliance documentation are reviewed by platform and configuration as part of the acquisition analysis. Blue UAS status alone does not establish every compliance requirement for a purchase. Heightened Senses prepares a written, sourced compliance analysis by configuration that an agency can place in its contract file. The agency and its contracting officer make the compliance determination."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 <link rel="stylesheet" href="assets/hs-design.css">
@@ -259,7 +391,7 @@
       <img class="logo-img" src="assets/logo-480.png" alt="Heightened Senses" width="480" height="101" loading="lazy" decoding="async">
       <p class="fcontact"><a href="tel:+19102402901">(910) 240-2901</a><br><a href="mailto:contracts@heightenedsenses.net">contracts@heightenedsenses.net</a></p>
       <p class="fmeta">Sneads Ferry, NC 28460</p>
-      <p class="fmeta">&#169; 2026 Heightened Senses, LLC</p>
+      <p class="fmeta">&#169; Heightened Senses, LLC</p>
     </div>
     <div class="fcol">
       <p class="fh">Credentials</p>
@@ -277,6 +409,16 @@
         <li><a href="capability-statement.html">Capability Statement</a></li>
         <li><a href="contact.html">Contact</a></li>
         <li><a class="social" href="https://www.linkedin.com/company/heightened-senses-llc" target="_blank" rel="noopener" aria-label="Heightened Senses on LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a></li>
+      </ul>
+    </nav>
+    <nav class="fcol" aria-label="Solutions">
+      <p class="fh">Solutions</p>
+      <ul class="flist flinks">
+        <li><a href="c-uas.html">Counter-UAS Integration</a></li>
+        <li><a href="c-uas-detection.html">Drone Detection</a></li>
+        <li><a href="c-uas-critical-infrastructure.html">Critical Infrastructure</a></li>
+        <li><a href="uas.html">UAS Integration</a></li>
+        <li><a href="training-advisory.html">Training &amp; Advisory</a></li>
       </ul>
     </nav>
   </div>

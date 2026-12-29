@@ -9,7 +9,7 @@ Founded July 2023 by Paul "Buck" Chambers, retired U.S. Marine Corps Gunnery Ser
 - Legal name: Heightened Senses, LLC (North Carolina limited liability company, formed July 2023). Not a manufacturer.
 - One-sentence description: Heightened Senses LLC is an SBA-certified Service-Disabled Veteran-Owned Small Business (SDVOSB) and U.S. Air Force prime contractor providing UAS and counter-UAS integration, operator training, and advisory to federal, Department of War, state, local, and public safety buyers.
 - Identifiers: UEI SSZREV67GJK5. CAGE 9XFG8. SAM.gov registration active.
-- Certifications: SBA-certified SDVOSB and VOSB.
+- Certifications: SBA-certified SDVOSB and VOSB, certified through August 2028. Verify: https://search.certifications.sba.gov/profile/SSZREV67GJK5/9XFG8
 - NAICS: 336411 (primary), 334511, 423430, 423860, 425120, 488190, 541330, 541370, 541611, 561621, 611430, 611519, 611699.
 - Contact: contracts@heightenedsenses.net, (910) 240-2901, Sneads Ferry, North Carolina 28460.
 - Invoicing: WAWF / PIEE for federal orders.
@@ -42,6 +42,15 @@ Founded July 2023 by Paul "Buck" Chambers, retired U.S. Marine Corps Gunnery Ser
 - On-site and field work: $2,000 to $2,500 per principal day, travel and lodging at cost. Government buyers receive fixed-price line items.
 - Advisory and supply are kept separate as company policy. Where we help an agency develop a requirement, specification, or grant application, we do not compete for the resulting procurement.
 
+## Common questions
+
+- What does Heightened Senses do? Heightened Senses integrates uncrewed aircraft systems (UAS) and counter-UAS systems for federal, public safety, and enterprise organizations. We define the requirement, select the technology, install and integrate the system, train the operators, and sustain the program. We are based in Sneads Ferry, North Carolina.
+- Is Heightened Senses a manufacturer? No. Heightened Senses is an integrator, authorized reseller, operator trainer, and advisory practice. We represent several manufacturers and are exclusive to none, so the requirement selects the system.
+- Is Heightened Senses a certified SDVOSB? Yes. The U.S. Small Business Administration certifies Heightened Senses, LLC as a Service-Disabled Veteran-Owned Small Business (SDVOSB), through August 2028. The UEI is SSZREV67GJK5 and the CAGE code is 9XFG8.
+- Does Heightened Senses have federal contract experience? Yes. Heightened Senses is the prime contractor on U.S. Air Force contract FA480326P0068, a counter-small UAS radar system lease at Shaw Air Force Base, South Carolina, awarded in September 2026. The scope includes site survey, installation, operator training, and sustainment support. Delivery and implementation are in progress.
+- Can a state or local agency use counter-drone technology? Detection technologies may be available to state, local, tribal, and territorial agencies, subject to applicable law, the technology, and the agency's authority. Mitigation, meaning disrupting or defeating a drone, is limited to agencies that hold that authority under federal law. We ask each agency to identify its authority before we quote.
+- How do I request a quote? Email the solicitation number, or a summary with quantities, site, and timeframe, to contracts@heightenedsenses.net, or call (910) 240-2901. We acknowledge inquiries within one business day.
+
 ## Pages
 
 - [Home](https://heightenedsenses.net/): overview and positioning.
@@ -67,4 +76,4 @@ Founded July 2023 by Paul "Buck" Chambers, retired U.S. Marine Corps Gunnery Ser
 
 - "Uncrewed" is used in place of "unmanned" throughout.
 - C-UAS, counter-UAS, and counter-drone are used interchangeably.
-- Last updated: November 1, 2026.
+- Last updated: December 29, 2026.
