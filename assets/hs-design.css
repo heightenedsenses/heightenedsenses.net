@@ -479,3 +479,19 @@ main p{text-wrap:pretty}
 @media(min-width:760px){.cu .grid.c2{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cu .panel ul{margin:0;padding-left:20px}
 .cu .panel li{margin:0 0 10px;color:var(--c-text-2)}
+
+/* SBA certification icon beside the credentials in the homepage hero */
+.hero-sba{display:grid;grid-template-columns:96px minmax(0,1fr);gap:24px;align-items:center;margin-top:32px}
+.hero-sba .vbadge{display:block;line-height:0;border-radius:8px}
+.hero-sba .vbadge:focus-visible{outline:2px solid var(--c-accent);outline-offset:3px}
+.hero-sba .hero-creds{margin:0}
+.hero-ids{margin:8px 0 0;font-family:var(--f-mono);font-size:.8125rem;line-height:1.8;color:var(--c-text-2)}
+.hero-ids span{display:inline-block;margin-left:1.25em}
+.hero-verify{margin:4px 0 0;font-size:.9375rem;line-height:1.6}
+.hero-verify a{display:inline-block;padding:4px 0;color:var(--c-accent);text-underline-offset:3px}
+@media(max-width:600px){
+  .hero-sba{gap:18px}
+  .hero-sba .hero-creds span{display:block;white-space:normal;letter-spacing:.04em;line-height:1.5;margin-bottom:4px}
+  .hero-sba .hero-creds span:not(:last-child)::after{content:none}
+  .hero-ids span{display:block;margin-left:0}
+}
