@@ -16,7 +16,7 @@ Founded July 2023 by Paul "Buck" Chambers, retired U.S. Marine Corps Gunnery Ser
 
 ## Federal performance (one record)
 
-- U.S. Air Force, 20th Fighter Wing, Shaw AFB, South Carolina. Counter-sUAS Radar System Lease, contract FA480326P0068, awarded September 2026 to Heightened Senses as prime contractor. Public record: https://www.usaspending.gov/award/CONT_AWD_FA480326P0068_9700_-NONE-_-NONE- Competed under a total small business set-aside. Lease of two Robin Radar IRIS 3D counter-sUAS radar systems, with site survey, installation, operator training, and sustainment support under contract. One-year base period and two priced option years. Delivery and implementation in progress.
+- U.S. Air Force, 20th Fighter Wing, Shaw AFB, South Carolina. Counter-sUAS Radar System Lease, contract FA480326P0068, awarded September 2026 to Heightened Senses as prime contractor. Public record: https://www.usaspending.gov/award/CONT_AWD_FA480326P0068_9700_-NONE-_-NONE- Competed under a total small business set-aside. Lease of two Robin Radar IRIS 3D counter-sUAS radar systems, with site survey, installation, operator training, and sustainment support under contract. One-year base period and two priced option years.
 
 ## Authorized manufacturer relationships
 
@@ -47,7 +47,7 @@ Founded July 2023 by Paul "Buck" Chambers, retired U.S. Marine Corps Gunnery Ser
 - What does Heightened Senses do? Heightened Senses integrates uncrewed aircraft systems (UAS) and counter-UAS systems for federal, public safety, and enterprise organizations. We define the requirement, select the technology, install and integrate the system, train the operators, and sustain the program. We are based in Sneads Ferry, North Carolina.
 - Is Heightened Senses a manufacturer? No. Heightened Senses is an integrator, authorized reseller, operator trainer, and advisory practice. We represent several manufacturers and are exclusive to none, so the requirement selects the system.
 - Is Heightened Senses a certified SDVOSB? Yes. The U.S. Small Business Administration certifies Heightened Senses, LLC as a Service-Disabled Veteran-Owned Small Business (SDVOSB), through August 2028. The UEI is SSZREV67GJK5 and the CAGE code is 9XFG8.
-- Does Heightened Senses have federal contract experience? Yes. Heightened Senses is the prime contractor on U.S. Air Force contract FA480326P0068, a counter-small UAS radar system lease at Shaw Air Force Base, South Carolina, awarded in September 2026. The scope includes site survey, installation, operator training, and sustainment support. Delivery and implementation are in progress.
+- Does Heightened Senses have federal contract experience? Yes. Heightened Senses is the prime contractor on U.S. Air Force contract FA480326P0068, a counter-small UAS radar system lease at Shaw Air Force Base, South Carolina, awarded in September 2026. The scope includes site survey, installation, operator training, and sustainment support.
 - Can a state or local agency use counter-drone technology? Detection technologies may be available to state, local, tribal, and territorial agencies, subject to applicable law, the technology, and the agency's authority. Mitigation, meaning disrupting or defeating a drone, is limited to agencies that hold that authority under federal law. We ask each agency to identify its authority before we quote.
 - How do I request a quote? Email the solicitation number, or a summary with quantities, site, and timeframe, to contracts@heightenedsenses.net, or call (910) 240-2901. We acknowledge inquiries within one business day.
 
@@ -66,7 +66,7 @@ Founded July 2023 by Paul "Buck" Chambers, retired U.S. Marine Corps Gunnery Ser
 - [Drone Detection for Correctional Facilities](https://heightenedsenses.net/c-uas-corrections.html): detection against contraband drops under the SAFER SKIES framework.
 - [South Carolina Act 150](https://heightenedsenses.net/sc-act-150.html): plain-language summary of South Carolina's drone law for military installations and correctional facilities, effective 1 January 2027.
 - [Training & Advisory](https://heightenedsenses.net/training-advisory.html): engagement model, published fee ranges, advisory focus areas, FAQ.
-- [Federal Experience](https://heightenedsenses.net/federal-experience.html): awarded contracts and active performance.
+- [Federal Experience](https://heightenedsenses.net/federal-experience.html): awarded contracts.
 - [How to Buy](https://heightenedsenses.net/how-to-buy.html): set-aside and procurement pathways.
 - [Teaming](https://heightenedsenses.net/teaming.html): how prime contractors, small businesses, and manufacturers team with Heightened Senses.
 - [About](https://heightenedsenses.net/about.html): founder and authorized partner ecosystem.
