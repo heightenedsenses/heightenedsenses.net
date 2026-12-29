@@ -472,3 +472,10 @@ main p{text-wrap:pretty}
   .site-list .sd{grid-column:1;grid-row:2;font-size:.9375rem}
   .site-list a::after{grid-column:2;grid-row:1/3}
 }
+.notice{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;padding:18px var(--inline);background:var(--c-surface-2);border-bottom:1px solid var(--c-rule);color:var(--c-text);text-decoration:none}
+.notice .nk{font-weight:600;color:var(--c-accent)}
+.notice .nt::after{content:"\00A0\2192";color:var(--c-accent)}
+.notice:hover .nt{text-decoration:underline;text-underline-offset:3px}
+@media(min-width:760px){.cu .grid.c2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cu .panel ul{margin:0;padding-left:20px}
+.cu .panel li{margin:0 0 10px;color:var(--c-text-2)}
