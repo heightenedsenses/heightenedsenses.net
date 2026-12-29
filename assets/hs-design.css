@@ -487,6 +487,8 @@ main p{text-wrap:pretty}
 .hero-sba .hero-creds{margin:0}
 .hero-ids{margin:8px 0 0;font-family:var(--f-mono);font-size:.8125rem;line-height:1.8;color:var(--c-text-2)}
 .hero-ids span{display:inline-block;margin-left:1.25em}
+.hero-verify{margin:4px 0 0;font-size:.9375rem;line-height:1.6}
+.hero-verify a{display:inline-block;padding:4px 0;color:var(--c-accent);text-underline-offset:3px}
 @media(max-width:600px){
   .hero-sba{gap:18px}
   .hero-sba .hero-creds span{display:block;white-space:normal;letter-spacing:.04em;line-height:1.5;margin-bottom:4px}
