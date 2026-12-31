@@ -8,9 +8,9 @@ Founded July 2023 by Paul "Buck" Chambers, retired U.S. Marine Corps Gunnery Ser
 
 - Legal name: Heightened Senses, LLC (North Carolina limited liability company, formed July 2023). Not a manufacturer.
 - One-sentence description: Heightened Senses LLC is an SBA-certified Service-Disabled Veteran-Owned Small Business (SDVOSB) and U.S. Air Force prime contractor providing UAS and counter-UAS integration, operator training, and advisory to federal, Department of War, state, local, and public safety buyers.
-- Identifiers: UEI SSZREV67GJK5. CAGE 9XFG8. SAM.gov registration active.
+- Identifiers: UEI SSZREV67GJK5. CAGE 9XFG8. SAM.gov registration active through December 2027.
 - Certifications: SBA-certified SDVOSB and VOSB, certified through August 2028. Verify: https://search.certifications.sba.gov/profile/SSZREV67GJK5/9XFG8
-- NAICS: 336411 (primary), 334511, 423430, 423860, 425120, 488190, 541330, 541370, 541611, 561621, 611430, 611519, 611699.
+- NAICS: 334511 (primary), 336411, 334220, 334290, 336413, 423430, 423860, 425120, 488190, 532490, 541330, 541370, 541611, 541690, 541990, 561621, 611430, 611512, 611519, 611699.
 - Contact: contracts@heightenedsenses.net, (910) 240-2901, Sneads Ferry, North Carolina 28460.
 - Invoicing: WAWF / PIEE for federal orders.
 
